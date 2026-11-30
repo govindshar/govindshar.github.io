@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anshika Singh · Founder & CEO, No Crumbs</title>
+<meta name="description" content="Anshika Singh, Founder & CEO of No Crumbs. 5+ years turning everyday businesses into online profit machines: 10M+ views in 90 days and ₹2–3 Cr in sales generated across brands.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap">
+<style>
+/* VOICE: confident, premium, a little cheeky. A founder profile that reads like a magazine cover story.
+   IDEA: a growth chart turned into a portrait; the numbers are the hero.
+   PICTURE: giant monogram medallion orbited by her five industries; a 0 → 10M growth line drawn on scroll.
+   COLOUR and TYPE: No Crumbs palette (ink, cobalt, lime, pink) with Archivo + Instrument Serif + Caveat.
+   LAYOUT: cover → numbers → the growth line → before/after machine → industries → playbook → CTA. */
+:root{--ink:#0e0f14;--mute:#5b5e6b;--line:#e6e6ea;--soft:#f4f4f6;--blue:#2a3cff;--lime:#c8ff3c;--pink:#ff3d7f;--paper:#f6f4ef}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,sans-serif;line-height:1.02;letter-spacing:-.03em;margin:0 0 .4em;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,60px);font-weight:800}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.hand{font-family:Caveat,cursive;font-weight:700}
+.mark{background:linear-gradient(var(--lime),var(--lime)) no-repeat 0 88%/100% 38%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+.kick{font-size:14px;font-weight:600;color:var(--mute);margin:0 0 .8em;display:flex;align-items:center;gap:10px}
+.kick::before{content:"";width:28px;height:2px;background:currentColor}
+.rv{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.solid{background:var(--ink);color:#fff}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;gap:22px;padding:16px max(5vw,18px);background:rgba(255,255,255,.88);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+nav .logo{font:800 22px Archivo;letter-spacing:-.04em;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:6px}
+nav a.l{text-decoration:none;font-size:15px;font-weight:500;color:var(--mute)}
+nav .cta{background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+/* cover */
+.cover{position:relative;padding:130px 0 70px;overflow:hidden}
+.cover .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,70px);align-items:center}
+.role{display:inline-flex;gap:8px;align-items:center;font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px;background:var(--lime)}
+.name{font:900 clamp(64px,11vw,170px)/.84 Archivo;font-stretch:115%;letter-spacing:-.06em;margin:22px 0 18px}
+.name span{display:block}.name .s2{color:var(--blue)}
+.claim{font:700 clamp(22px,2.4vw,34px)/1.2 Archivo;letter-spacing:-.02em;max-width:640px}
+.claim .serif{font-weight:400;font-size:1.12em}
+.medal{position:relative;aspect-ratio:1;max-width:520px;margin-left:auto;width:100%}
+.medal .core{position:absolute;inset:14%;border-radius:50%;background:var(--blue);display:grid;place-items:center;color:#fff;overflow:hidden;box-shadow:0 40px 80px -30px rgba(42,60,255,.6)}
+.medal .core b{font:900 clamp(90px,13vw,190px)/1 Archivo;letter-spacing:-.07em;font-stretch:120%}
+.medal .core i{position:absolute;inset:0;background:repeating-radial-gradient(circle at 50% 50%,rgba(255,255,255,.07) 0 2px,transparent 2px 22px)}
+.medal .core small{position:absolute;bottom:18%;font:600 15px Inter;color:#dfe3ff;letter-spacing:.02em}
+.orbit{position:absolute;inset:0;border:2px dashed rgba(14,15,20,.18);border-radius:50%;animation:spin 50s linear infinite}
+.orbit .ic{position:absolute;width:74px;height:74px;margin:-37px;border-radius:50%;background:#fff;box-shadow:0 14px 30px -12px rgba(0,0,0,.35);display:grid;place-items:center;animation:spin 50s linear infinite reverse}
+.orbit .ic svg{width:38px;height:38px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.medal .tagn{position:absolute;right:-4%;top:-4%;font-size:30px;color:var(--pink);transform:rotate(-8deg)}
+.ribbon{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.ribbon span{padding:9px 16px;border:1.5px solid var(--ink);border-radius:999px;font-weight:600;font-size:15px}
+/* numbers */
+.nums{background:var(--ink);color:#fff;padding:clamp(70px,9vw,120px) 0}
+.nums .kick{color:#a3a6b3}
+.ng{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px}
+.n{border-radius:24px;padding:28px 24px 24px;background:#17181f;display:flex;flex-direction:column;min-height:250px;position:relative;overflow:hidden}
+.n.big{grid-column:span 2;background:var(--blue)}
+.n.lime{background:var(--lime);color:var(--ink)}
+.n b{font:900 clamp(54px,6vw,96px)/.9 Archivo;letter-spacing:-.05em;font-stretch:110%;font-variant-numeric:tabular-nums;white-space:nowrap}
+.n .u{font-size:.5em;letter-spacing:-.02em}
+.n p{margin:auto 0 0;font-size:16px;color:inherit;opacity:.85}
+.n small{font-weight:700;font-size:13px;opacity:.7;margin-bottom:12px}
+.n svg.spark{position:absolute;right:-10px;bottom:-10px;width:60%;opacity:.25}
+/* growth */
+.growth{padding:clamp(80px,10vw,140px) 0}
+.chart{position:relative;margin-top:34px;border-radius:28px;background:var(--paper);padding:clamp(18px,3vw,40px)}
+.fig{position:relative;height:min(52vh,460px)}
+.fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.chart .lg{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:14px;color:var(--mute);margin-top:14px}
+/* machine */
+.mach{padding:clamp(70px,9vw,120px) 0;background:var(--paper)}
+.bm{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:stretch;margin-top:40px}
+.side{border-radius:26px;padding:30px;display:flex;flex-direction:column;gap:14px}
+.side.bore{background:#e9e9ec;color:#62646f}
+.side.prof{background:var(--ink);color:#fff}
+.side h3{font-size:clamp(26px,2.6vw,36px);margin:0}
+.side ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.side li{padding:12px 16px;border-radius:14px;font-weight:600;font-size:15.5px}
+.bore li{background:#f6f6f8;text-decoration:line-through;text-decoration-color:rgba(0,0,0,.3)}
+.prof li{background:#1c1d25}.prof li::before{content:"↗ ";color:var(--lime)}
+.gear{display:grid;place-items:center}
+.gear svg{width:clamp(80px,10vw,140px);animation:spin 9s linear infinite}
+.arrow{font:900 40px Archivo;color:var(--blue);text-align:center}
+/* industries */
+.ind{padding:clamp(80px,10vw,140px) 0}
+.ig{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:40px}
+.it{border-radius:24px;padding:26px 20px;background:var(--soft);display:flex;flex-direction:column;gap:14px;min-height:300px;transition:transform .35s,background .35s}
+.it:hover{transform:translateY(-6px) rotate(-1deg)}
+.it .ico{width:70px;height:70px;border-radius:20px;display:grid;place-items:center}
+.it .ico svg{width:40px;height:40px}
+.it b{font:800 22px/1.1 Archivo;letter-spacing:-.02em}
+.it p{font-size:14.5px;color:var(--mute);margin:0}
+.it em{margin-top:auto;font-style:normal;font-size:13px;font-weight:700;color:var(--ink)}
+/* playbook */
+.play{background:var(--blue);color:#fff;padding:clamp(80px,10vw,140px) 0}
+.play .kick{color:#dfe3ff}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:44px;counter-reset:s}
+.steps div{border-top:2px solid rgba(255,255,255,.35);padding-top:20px;counter-increment:s}
+.steps div::before{content:"0" counter(s);display:block;font:900 52px Archivo;color:var(--lime);margin-bottom:6px}
+.steps b{display:block;font:700 22px Archivo;margin-bottom:6px}
+.steps p{color:#dfe3ff;font-size:15.5px;margin:0}
+/* principles */
+.prin{padding:clamp(80px,10vw,130px) 0}
+.pq{font:400 clamp(34px,5vw,72px)/1.05 "Instrument Serif",serif;font-style:italic;letter-spacing:-.02em;max-width:1050px}
+.pq b{font:900 1em Archivo;font-style:normal;font-stretch:110%;letter-spacing:-.04em}
+.pl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+.pl div{border:1.5px solid var(--ink);border-radius:22px;padding:24px}
+.pl b{display:block;font:800 21px Archivo;margin-bottom:6px}
+.pl p{margin:0;color:var(--mute);font-size:15.5px}
+/* cta */
+.cta2{background:var(--ink);color:#fff;text-align:center;padding:clamp(90px,12vw,160px) 0;position:relative;overflow:hidden}
+.cta2 h2{font-size:clamp(46px,8vw,120px);line-height:.92}
+.cta2 p{margin:18px auto 30px;color:#c8cad4;font-size:18px}
+.cta2 .btn{border-color:#fff;color:#fff}.cta2 .btn.l{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+footer{padding:22px max(5vw,18px);font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(max-width:980px){.ng{grid-template-columns:repeat(2,minmax(0,1fr))}.ig{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.cover .grid,.bm{grid-template-columns:minmax(0,1fr)}.medal{max-width:380px;margin:10px auto 0}.n.big{grid-column:span 2}.pl{grid-template-columns:minmax(0,1fr)}nav a.l{display:none}.gear svg{width:70px}}
+@media(max-width:520px){.ng,.ig,.steps{grid-template-columns:minmax(0,1fr)}.n.big{grid-column:auto}.n{min-height:200px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="./"><svg viewBox="0 0 40 40" width="30" height="30" aria-hidden="true"><path d="M20 2a18 18 0 1 0 17.6 14.2 6 6 0 0 1-7.2-5.6 6 6 0 0 1-6-7.3A18 18 0 0 0 20 2z" fill="#0e0f14"/><circle cx="13" cy="15" r="2.4" fill="#c8ff3c"/><circle cx="22" cy="25" r="2.4" fill="#c8ff3c"/><circle cx="12" cy="26" r="1.8" fill="#c8ff3c"/></svg>no crumbs<span style="color:var(--blue)">.</span></a>
+  <a class="l" href="./#brand">Work</a>
+  <a class="l" href="./#process">How we cook</a>
+  <a class="l" href="founder.html" style="color:var(--ink)">Founder</a>
+  <a class="cta" href="./#contact">Start a project</a>
+</nav>
+
+<header class="cover">
+  <div class="wrap grid">
+    <div>
+      <span class="role rv">★ Founder & CEO, No Crumbs</span>
+      <h1 class="name rv d1"><span>Anshika</span><span class="s2">Singh.</span></h1>
+      <p class="claim rv d2">She turns <span class="serif">“boring”</span> businesses into <span class="mark">online profit machines.</span></p>
+      <div class="ribbon rv d3"><span>5+ years</span><span>5 industries</span><span>10M+ views in 90 days</span><span>₹2–3 Cr in sales</span></div>
+    </div>
+    <div class="medal rv d2" aria-hidden="true">
+      <div class="orbit" id="orbit"></div>
+      <div class="core"><i></i><b>AS</b><small>founder · ceo · operator</small></div>
+      <span class="tagn hand">the brain behind it ↘</span>
+    </div>
+  </div>
+</header>
+
+<section class="nums" id="numbers">
+  <div class="wrap">
+    <p class="kick rv">The receipts</p>
+    <h2 class="rv">Numbers, <span class="serif">not vibes.</span></h2>
+    <div class="ng">
+      <div class="n big rv"><small>Views in the first 30 days</small><b data-to="1" data-suf="M+">0</b><p>Over a million views on the dashboard within a month of going live.</p><svg class="spark" viewBox="0 0 200 80"><path d="M0 78 C60 76 90 60 120 40 S180 6 200 2" fill="none" stroke="#fff" stroke-width="6"/></svg></div>
+      <div class="n lime rv d1"><small>Views in 90 days</small><b data-to="10" data-suf="M+">0</b><p>From one million to ten, in three months.</p></div>
+      <div class="n rv d2"><small>Sales generated</small><b style="font-size:clamp(40px,4.2vw,70px)" data-pre="₹" data-to="3" data-from="2" data-range="1" data-suf=" Cr">₹0</b><p>Total sales driven across the brands she has worked with.</p></div>
+      <div class="n rv"><small>Experience</small><b data-to="5" data-suf="+ yrs">0</b><p>Growing brands online, from strategy to the post that sells.</p></div>
+      <div class="n rv d1"><small>Industries</small><b data-to="5" data-suf="">0</b><p>Education, clothing, hospitality, kids' play areas and cafés.</p></div>
+      <div class="n big rv d2" style="background:#17181f;border:2px solid var(--blue)"><small>Growth in views, day 30 → day 90</small><b data-to="10" data-suf="×">0</b><p>Ten times the views in sixty days, by changing how the business shows up online.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="growth">
+  <div class="wrap">
+    <p class="kick rv">The curve</p>
+    <h2 class="rv">From zero to <span class="serif">ten million</span> in ninety days.</h2>
+    <p class="rv" style="color:var(--mute);font-size:17.5px">The milestones that matter: a million views by day 30, ten million by day 90.</p>
+    <div class="chart rv d1">
+      <div class="fig" id="fig"><svg id="gs" role="img" aria-label="Views growth: about 1 million by day 30 and 10 million by day 90"></svg></div>
+      <div class="lg"><span>● Milestones reported on the account dashboard</span><span>Line between points is drawn for illustration</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="mach">
+  <div class="wrap">
+    <p class="kick rv">What she actually does</p>
+    <h2 class="rv">Boring business in. <span class="serif">Profit machine out.</span></h2>
+    <div class="bm">
+      <div class="side bore rv"><small style="font-weight:700">BEFORE</small><h3>“We're just a regular business.”</h3><ul><li>Posting when someone remembers</li><li>Pretty pictures, zero sales</li><li>Walk-ins only on weekends</li><li>Nobody knows the brand story</li></ul></div>
+      <div class="gear rv d1"><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#2a3cff" d="M56 4l3 11a36 36 0 0 1 9 4l10-6 8 8-6 10a36 36 0 0 1 4 9l11 3v12l-11 3a36 36 0 0 1-4 9l6 10-8 8-10-6a36 36 0 0 1-9 4l-3 11H44l-3-11a36 36 0 0 1-9-4l-10 6-8-8 6-10a36 36 0 0 1-4-9L5 56V44l11-3a36 36 0 0 1 4-9l-6-10 8-8 10 6a36 36 0 0 1 9-4l3-11z"/><circle cx="50" cy="50" r="16" fill="#c8ff3c"/></svg><span class="hand" style="font-size:24px;color:var(--blue)">the No Crumbs<br>machine</span></div>
+      <div class="side prof rv d2"><small style="font-weight:700;color:var(--lime)">AFTER</small><h3>A brand people stop, save and buy.</h3><ul><li>A content engine that runs every week</li><li>Content built to convert, not just look good</li><li>Online attention turned into footfall</li><li>A story customers repeat for you</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="ind">
+  <div class="wrap">
+    <p class="kick rv">Where she's done it</p>
+    <h2 class="rv">Five industries. <span class="serif">One playbook.</span></h2>
+    <div class="ig" id="ig"></div>
+  </div>
+</section>
+
+<section class="play">
+  <div class="wrap">
+    <p class="kick rv">The playbook</p>
+    <h2 class="rv">How a regular business becomes <span class="serif">the one everyone's talking about.</span></h2>
+    <div class="steps rv d1">
+      <div><b>Find the hook</b><p>What makes this business worth a stop-scroll? Every brand has one; most just haven't said it out loud.</p></div>
+      <div><b>Build the engine</b><p>A weekly system of reels, posts and stories that runs on a calendar, not on mood.</p></div>
+      <div><b>Turn views into sales</b><p>Offers, DMs, walk-ins and bookings: every piece of content has a job and a next step.</p></div>
+      <div><b>Scale what works</b><p>Read the dashboard, double down on the winners, cut the rest. Repeat until it compounds.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="prin">
+  <div class="wrap">
+    <p class="kick rv">What she believes</p>
+    <p class="pq rv">There's no such thing as a <b>boring</b> business. Only one that hasn't been <span class="mark">told well</span> yet.</p>
+    <div class="pl">
+      <div class="rv"><b>Revenue over reach</b><p>Views are the start, not the scoreboard. The work is measured in sales.</p></div>
+      <div class="rv d1"><b>Consistency beats viral</b><p>One lucky post doesn't build a brand. A system that posts every week does.</p></div>
+      <div class="rv d2"><b>Founder-level care</b><p>Every brand is treated like it's her own, from the first brief to the hundredth post.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta2" id="contact">
+  <div class="wrap">
+    <p class="hand rv" style="font-size:34px;color:var(--lime);margin:0">your business could be next</p>
+    <h2 class="rv d1">Let's make it <span class="serif" style="font-weight:400">profitable.</span></h2>
+    <p class="rv d2">Tell Anshika about your business. If it's “boring”, even better.</p>
+    <div class="rv d2" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn l" href="./#contact">Start a project</a><a class="btn" href="./#brand">See the work</a></div>
+  </div>
+</section>
+<footer><span>© 2026 No Crumbs Studio</span><span>Figures are as reported by the founder.</span></footer>
+
+<script>
+{
+const IND = [
+  {n: 'Education', d: 'Courses, coaching and institutes that need students to trust them before they ever visit.', c: '#2a3cff', bg: '#e6e9ff', i: '<path d="M4 15l16-8 16 8-16 8z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M10 19v8c3 3 7 4 10 4s7-1 10-4v-8M36 15v9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>'},
+  {n: 'Clothing', d: 'Fashion labels where the feed is the store window and every reel is a fitting room.', c: '#ff3d7f', bg: '#ffe6ef', i: '<path d="M14 6l-8 5 3 7 4-2v18h14V16l4 2 3-7-8-5c-1 3-4 5-6 5s-5-2-6-5z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>'},
+  {n: 'Hospitality', d: 'Hotels and stays that sell the feeling of being there, before anyone books.', c: '#0e7c66', bg: '#dcf5ee', i: '<path d="M5 30h30M8 30V18a12 12 0 0 1 24 0v12M20 6v4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="5" r="2" fill="currentColor"/>'},
+  {n: 'Kids play areas', d: 'Play zones where parents decide on Instagram before the kids ever ask.', c: '#e08a00', bg: '#fff1d6', i: '<path d="M8 34l10-26 10 26M12 24h12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="31" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="3"/>'},
+  {n: 'Cafés', d: 'Cafés that need the table full on a Tuesday, not just a pretty latte on Sunday.', c: '#7a4a2a', bg: '#f3e6dc', i: '<path d="M7 14h20v10a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8zM27 17h3a4 4 0 0 1 0 8h-3M12 5c0 3 3 3 3 6M18 5c0 3 3 3 3 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'}
+];
+document.getElementById('ig').innerHTML = IND.map((x, k) => '<div class="it rv d' + (k % 4) + '"><span class="ico" style="background:' + x.bg + ';color:' + x.c + '"><svg viewBox="0 0 40 40">' + x.i + '</svg></span><b>' + x.n + '</b><p>' + x.d + '</p><em style="color:' + x.c + '">● worked with brands here</em></div>').join('');
+const orb = document.getElementById('orbit');
+orb.innerHTML = IND.map((x, k) => { const a = k / IND.length * Math.PI * 2 - Math.PI / 2; return '<span class="ic" style="left:' + (50 + 50 * Math.cos(a)) + '%;top:' + (50 + 50 * Math.sin(a)) + '%;color:' + x.c + '"><svg viewBox="0 0 40 40">' + x.i + '</svg></span>'; }).join('');
+
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function count(el){
+  const to = +el.dataset.to, from = +(el.dataset.from || 0), pre = el.dataset.pre || '', suf = el.dataset.suf || '', range = el.dataset.range;
+  const t0 = performance.now(), dur = RM ? 0 : 1400;
+  const step = now => { const p = dur ? Math.min(1, (now - t0) / dur) : 1; const e = 1 - Math.pow(1 - p, 3);
+    if (range) el.innerHTML = pre + Math.round(from * e) + '–' + Math.round(to * e) + '<span class="u">' + suf + '</span>';
+    else el.innerHTML = pre + Math.round(to * e) + '<span class="u">' + suf + '</span>';
+    if (p < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+const io = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('in'); e.target.querySelectorAll('b[data-to]').forEach(count); if (e.target.matches('b[data-to]')) count(e.target); io.unobserve(e.target); } }, {threshold: .2});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+// growth chart
+const s = document.getElementById('gs');
+let drawn = false;
+function draw(){
+  const W = s.clientWidth, H = s.clientHeight; const sm = W < 520;
+  const L = sm ? 44 : 64, R = 20, T = 20, B = 40; const x = d => L + (W - L - R) * d / 90, y = v => T + (H - T - B) * (1 - v / 10.5);
+  const pts = [[0, 0], [30, 1], [90, 10]];
+  const curve = 'M' + x(0) + ' ' + y(0) + ' C' + x(15) + ' ' + y(0.1) + ',' + x(22) + ' ' + y(0.7) + ',' + x(30) + ' ' + y(1) + ' C' + x(50) + ' ' + y(1.8) + ',' + x(72) + ' ' + y(4.5) + ',' + x(90) + ' ' + y(10);
+  const ticks = [0, 2, 4, 6, 8, 10].map(v => '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(v) + '" y2="' + y(v) + '" stroke="#e2ddd2"/><text x="' + (L - 10) + '" y="' + (y(v) + 4) + '" text-anchor="end" font-size="12" fill="#8a8c95">' + v + 'M</text>').join('');
+  const days = [0, 30, 60, 90].map(d => '<text x="' + x(d) + '" y="' + (H - 12) + '" text-anchor="middle" font-size="12" fill="#8a8c95">day ' + d + '</text>').join('');
+  const lab = (d, v, t, sub, dx, anchor) => '<g class="pt" style="opacity:0;transition:opacity .5s"><circle cx="' + x(d) + '" cy="' + y(v) + '" r="9" fill="#c8ff3c" stroke="#0e0f14" stroke-width="3"/><text x="' + (x(d) + dx) + '" y="' + (y(v) - 18) + '" text-anchor="' + anchor + '" font-family="Archivo" font-weight="900" font-size="' + (sm ? 22 : 30) + '" fill="#0e0f14">' + t + '</text><text x="' + (x(d) + dx) + '" y="' + (y(v) + (sm ? 0 : 2)) + '" dy="' + (sm ? -42 : -52) + '" text-anchor="' + anchor + '" font-size="13" font-weight="600" fill="#5b5e6b">' + sub + '</text></g>';
+  s.innerHTML = '<defs><linearGradient id="gf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3cff" stop-opacity=".22"/><stop offset="1" stop-color="#2a3cff" stop-opacity="0"/></linearGradient></defs>' + ticks + days +
+    '<path id="ga" d="' + curve + ' L' + x(90) + ' ' + y(0) + ' L' + x(0) + ' ' + y(0) + 'Z" fill="url(#gf)" style="opacity:0;transition:opacity 1s .8s"/>' +
+    '<path id="gl" d="' + curve + '" fill="none" stroke="#2a3cff" stroke-width="5" stroke-linecap="round"/>' +
+    lab(30, 1, '1M+', 'by day 30', 0, 'middle') + lab(90, 10, '10M+', 'by day 90', -6, 'end');
+  const gl = s.querySelector('#gl'), len = gl.getTotalLength();
+  gl.style.strokeDasharray = len; gl.style.strokeDashoffset = drawn ? 0 : len;
+  if (drawn) show();
+}
+function show(){ const gl = s.querySelector('#gl'); gl.style.transition = RM ? 'none' : 'stroke-dashoffset 2.2s cubic-bezier(.4,0,.2,1)'; gl.style.strokeDashoffset = 0; s.querySelector('#ga').style.opacity = 1; s.querySelectorAll('.pt').forEach((p, k) => { p.style.transitionDelay = (RM ? 0 : 0.9 + k * 1.1) + 's'; p.style.opacity = 1; }); }
+const ro = new ResizeObserver(draw); ro.observe(s);
+new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { drawn = true; show(); o.disconnect(); } }, {threshold: .35}).observe(s);
+}
+</script>
+</body>
+</html>
